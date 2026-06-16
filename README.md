@@ -66,6 +66,15 @@ Primary packages include:
 
 Additional package requirements are listed within individual scripts.
 
+## Code Availability
+
+All R scripts used for data harmonization, environmental covariate extraction, demographic model training, model validation, and spatial projection are available in this repository.
+
+Original tree-level inventory records, exact plot coordinates, and harmonized demographic training datasets are not distributed because they are subject to data-sharing restrictions imposed by contributing data providers.
+
+Users with authorized access to the underlying inventory data can reproduce the complete workflow using the scripts provided here.
+
+
 ## Data Availability
 
 Original tree-level inventory records, exact plot coordinates, and harmonized demographic training datasets are not distributed through this repository because they are subject to data-sharing restrictions imposed by contributing data providers.
