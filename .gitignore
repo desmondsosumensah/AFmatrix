@@ -1,0 +1,10 @@
+*.RData
+*.rds
+*.Rhistory
+*.tif
+*.grd
+*.gri
+*.csv
+Results/
+Outputs/
+logs/
