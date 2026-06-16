@@ -91,7 +91,7 @@ run_projection_bootstrap <- function(
   Biomass <- as.data.frame(fread("BIOMASS_AF.csv")) %>%
     mutate(SPCD = as.factor(SPCD), DGP = as.numeric(DGP))
   
-  dffinal <- as.data.frame(fread("/depot/liang292/data/Desmond/New_Africa/dffinal_Africa.csv"))
+  dffinal <- as.data.frame(fread("/dffinal_Africa.csv"))
   
   dbh_mean_all <- dffinal %>%
     group_by(DGP) %>%
